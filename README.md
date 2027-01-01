@@ -2,6 +2,8 @@
 
 A solar tracking and monitoring project for an ESP32, light sensors, motors and a Next.js web dashboard.
 
+[View the live demo](https://solar-tracker-scene.netlify.app/)
+
 ## What it is
 
 The project combines hardware control with a 3D dashboard. It can read sensor values from an ESP32 or run in simulation mode without hardware.
